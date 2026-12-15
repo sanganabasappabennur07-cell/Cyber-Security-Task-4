@@ -1,14 +1,5 @@
 #  Task 4: Setup and Use a Firewall on Windows
 
-### Cyber Security Internship | Firewall Configuration & Network Traffic Filtering
-
-![Platform](https://img.shields.io/badge/Platform-Windows-blue)
-![Security](https://img.shields.io/badge/Domain-Cyber%20Security-red)
-![Firewall](https://img.shields.io/badge/Tool-Windows%20Defender%20Firewall-green)
-![Status](https://img.shields.io/badge/Project-Completed-success)
-
----
-
 ##  Project Overview
 
 This project demonstrates the configuration and testing of Windows Firewall rules to improve system security by controlling incoming network traffic.
